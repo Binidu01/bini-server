@@ -1,6 +1,6 @@
 {
   "name": "bini-server",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Production server for bini-router apps.",
   "type": "module",
   "main": "./dist/index.js",
@@ -38,7 +38,6 @@
     "spa",
     "ssg",
     "vite",
-    "hono",
     "production",
     "node",
     "static-server",
@@ -55,11 +54,14 @@
   "bugs": {
     "url": "https://github.com/Binidu01/bini-server/issues"
   },
-  "dependencies": {
-    "bini-env": "2.0.1"
+
+  "peerDependencies": {
+    "bini-router": ">=3.0.0",
+    "bini-env": ">=2.0.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
+    "bini-router": "3.0.0",
     "tsup": "^8.5.1",
     "typescript": "^5.8.3"
   },
